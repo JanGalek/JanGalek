@@ -39,29 +39,29 @@
              <rect x="0" y="0" width="450" height="8" fill="white" rx="5"/>
         </mask>
         
-            <rect mask="url(#rect-mask)" x="0" y="0" width="185.92228210809247" height="8" fill="#4F5D95"/>
+            <rect mask="url(#rect-mask)" x="0" y="0" width="244.93861016985153" height="8" fill="#4F5D95"/>
         
-            <rect mask="url(#rect-mask)" x="185.92228210809247" y="0" width="53.731981080844584" height="8" fill="#00ADD8"/>
+            <rect mask="url(#rect-mask)" x="244.93861016985153" y="0" width="41.67181317205496" height="8" fill="#00ADD8"/>
         
-            <rect mask="url(#rect-mask)" x="239.65426318893705" y="0" width="48.51582084647256" height="8" fill="#f2a542"/>
+            <rect mask="url(#rect-mask)" x="286.6104233419065" y="0" width="37.70754633819055" height="8" fill="#f2a542"/>
         
-            <rect mask="url(#rect-mask)" x="288.1700840354096" y="0" width="27.993690497739973" height="8" fill="#f1e05a"/>
+            <rect mask="url(#rect-mask)" x="324.317969680097" y="0" width="21.917188591240095" height="8" fill="#f1e05a"/>
         
-            <rect mask="url(#rect-mask)" x="316.1637745331496" y="0" width="22.81650543347937" height="8" fill="#a56de2"/>
+            <rect mask="url(#rect-mask)" x="346.2351582713371" y="0" width="17.69533027700128" height="8" fill="#a56de2"/>
         
-            <rect mask="url(#rect-mask)" x="338.980279966629" y="0" width="19.219117270843032" height="8" fill="#000080"/>
+            <rect mask="url(#rect-mask)" x="363.9304885483384" y="0" width="14.905377544843669" height="8" fill="#000080"/>
         
-            <rect mask="url(#rect-mask)" x="358.199397237472" y="0" width="15.96128399640106" height="8" fill="#3178c6"/>
+            <rect mask="url(#rect-mask)" x="378.83586609318206" y="0" width="12.378766449786756" height="8" fill="#3178c6"/>
         
-            <rect mask="url(#rect-mask)" x="374.16068123387305" y="0" width="15.216898324568652" height="8" fill="#00ADD8"/>
+            <rect mask="url(#rect-mask)" x="391.21463254296884" y="0" width="11.80145848494767" height="8" fill="#00ADD8"/>
         
-            <rect mask="url(#rect-mask)" x="389.3775795584417" y="0" width="12.391899844166115" height="8" fill="#663399"/>
+            <rect mask="url(#rect-mask)" x="403.0160910279165" y="0" width="9.610532214994043" height="8" fill="#663399"/>
         
-            <rect mask="url(#rect-mask)" x="401.76947940260783" y="0" width="12.02579374754109" height="8" fill="#dea584"/>
+            <rect mask="url(#rect-mask)" x="412.62662324291057" y="0" width="9.326598800427515" height="8" fill="#dea584"/>
         
-            <rect mask="url(#rect-mask)" x="413.79527315014894" y="0" width="6.954262454186641" height="8" fill="#e34c26"/>
+            <rect mask="url(#rect-mask)" x="421.9532220433381" y="0" width="5.393375042403089" height="8" fill="#e34c26"/>
         
-            <rect mask="url(#rect-mask)" x="420.74953560433556" y="0" width="29.250464395664437" height="8" fill="#d4d4d4"/>
+            <rect mask="url(#rect-mask)" x="427.34659708574117" y="0" width="22.653402914258862" height="8" fill="#d4d4d4"/>
         
 
         <g transform="translate(5, 25)">
@@ -71,32 +71,32 @@
                     
                         <g transform="translate(0, 0)" class="stagger" style="animation-delay: 450ms">
                             <circle cx="5" cy="6" r="5" fill="#4F5D95" />
-                            <text x="15" y="10" class='lang-name'>PHP 41.32%</text>
+                            <text x="15" y="10" class='lang-name'>PHP 54.43%</text>
                         </g>
                     
                         <g transform="translate(0, 25)" class="stagger" style="animation-delay: 550ms">
                             <circle cx="5" cy="6" r="5" fill="#00ADD8" />
-                            <text x="15" y="10" class='lang-name'>Go 11.94%</text>
+                            <text x="15" y="10" class='lang-name'>Go 9.26%</text>
                         </g>
                     
                         <g transform="translate(0, 50)" class="stagger" style="animation-delay: 650ms">
                             <circle cx="5" cy="6" r="5" fill="#f2a542" />
-                            <text x="15" y="10" class='lang-name'>Latte 10.78%</text>
+                            <text x="15" y="10" class='lang-name'>Latte 8.38%</text>
                         </g>
                     
                         <g transform="translate(0, 75)" class="stagger" style="animation-delay: 750ms">
                             <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-                            <text x="15" y="10" class='lang-name'>JavaScript 6.22%</text>
+                            <text x="15" y="10" class='lang-name'>JavaScript 4.87%</text>
                         </g>
                     
                         <g transform="translate(0, 100)" class="stagger" style="animation-delay: 850ms">
                             <circle cx="5" cy="6" r="5" fill="#a56de2" />
-                            <text x="15" y="10" class='lang-name'>Vala 5.07%</text>
+                            <text x="15" y="10" class='lang-name'>Vala 3.93%</text>
                         </g>
                     
                         <g transform="translate(0, 125)" class="stagger" style="animation-delay: 950ms">
                             <circle cx="5" cy="6" r="5" fill="#000080" />
-                            <text x="15" y="10" class='lang-name'>Lua 4.27%</text>
+                            <text x="15" y="10" class='lang-name'>Lua 3.31%</text>
                         </g>
                     
                 </g>
@@ -107,32 +107,32 @@
                     
                         <g transform="translate(0, 0)" class="stagger" style="animation-delay: 450ms">
                             <circle cx="5" cy="6" r="5" fill="#3178c6" />
-                            <text x="15" y="10" class='lang-name'>TypeScript 3.55%</text>
+                            <text x="15" y="10" class='lang-name'>TypeScript 2.75%</text>
                         </g>
                     
                         <g transform="translate(0, 25)" class="stagger" style="animation-delay: 550ms">
                             <circle cx="5" cy="6" r="5" fill="#00ADD8" />
-                            <text x="15" y="10" class='lang-name'>Go Template 3.38%</text>
+                            <text x="15" y="10" class='lang-name'>Go Template 2.62%</text>
                         </g>
                     
                         <g transform="translate(0, 50)" class="stagger" style="animation-delay: 650ms">
                             <circle cx="5" cy="6" r="5" fill="#663399" />
-                            <text x="15" y="10" class='lang-name'>CSS 2.75%</text>
+                            <text x="15" y="10" class='lang-name'>CSS 2.14%</text>
                         </g>
                     
                         <g transform="translate(0, 75)" class="stagger" style="animation-delay: 750ms">
                             <circle cx="5" cy="6" r="5" fill="#dea584" />
-                            <text x="15" y="10" class='lang-name'>Rust 2.67%</text>
+                            <text x="15" y="10" class='lang-name'>Rust 2.07%</text>
                         </g>
                     
                         <g transform="translate(0, 100)" class="stagger" style="animation-delay: 850ms">
                             <circle cx="5" cy="6" r="5" fill="#e34c26" />
-                            <text x="15" y="10" class='lang-name'>HTML 1.55%</text>
+                            <text x="15" y="10" class='lang-name'>HTML 1.20%</text>
                         </g>
                     
                         <g transform="translate(0, 125)" class="stagger" style="animation-delay: 950ms">
                             <circle cx="5" cy="6" r="5" fill="#d4d4d4" />
-                            <text x="15" y="10" class='lang-name'>Others 6.50%</text>
+                            <text x="15" y="10" class='lang-name'>Others 5.03%</text>
                         </g>
                     
                 </g>
@@ -182,7 +182,7 @@
 
         <g transform="translate(0, 20)">
 			<text x="78" y="30" fill="#2eb872" font-family="Segoe UI, Ubuntu, sans-serif" font-weight="bold" font-size="22px" text-anchor="middle">
-                3.7K
+                3.8K
             </text>
             <text x="78" y="55" fill="#a4b1cd" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12px" text-anchor="middle">
                 Total Contributions
@@ -197,13 +197,13 @@
         <g transform="translate(156, 15)">
             <path d="M79,32 C84.8,32 89.5,28.5 89.5,22.3 C89.5,19.7 88.6,15.3 85.1,11.8 C85.5,14.4 82.9,15.3 82.9,15.3 C82.5,11.8 79,5.7 73.8,4.8 C74.4,8.3 74.6,11.8 70.3,15.3 C68.1,17 66.8,20 66.8,23.1 C66.8,28.5 71.5,32 79,32 M79,30.2 C76.1,30.2 73.8,28.5 73.8,25.4 C73.8,24.1 74.2,21.9 76,20.2 C75.8,21.9 77.3,22.8 77.3,22.8 C76.6,20.6 78.2,17.1 80.8,16.7 C80.5,18.4 80.4,20.2 82.6,21.9 C83.7,22.8 84.3,24.3 84.3,25.8 C84.3,28.5 81.9,30.2 79,30.2" fill="#2eb872"/>
             <text x="79" y="54" fill="#2eb872" font-family="Segoe UI, Ubuntu, sans-serif" font-weight="bold" font-size="22px" text-anchor="middle">
-                13
+                15
             </text>
             <text x="79" y="74" fill="#2eb872" font-family="Segoe UI, Ubuntu, sans-serif" font-weight="bold" font-size="12px" text-anchor="middle">
                 Current Streak
             </text>
             <text x="79" y="94" fill="#ffffff" opacity="0.6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10px" text-anchor="middle">
-                Nov 11, 2026 - Nov 23, 2026
+                Nov 11, 2026 - Nov 25, 2026
             </text>
         </g>
 
