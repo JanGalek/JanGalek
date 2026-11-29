@@ -39,29 +39,29 @@
              <rect x="0" y="0" width="450" height="8" fill="white" rx="5"/>
         </mask>
         
-            <rect mask="url(#rect-mask)" x="0" y="0" width="244.93861016985153" height="8" fill="#4F5D95"/>
+            <rect mask="url(#rect-mask)" x="0" y="0" width="244.9379531047363" height="8" fill="#4F5D95"/>
         
-            <rect mask="url(#rect-mask)" x="244.93861016985153" y="0" width="41.67181317205496" height="8" fill="#00ADD8"/>
+            <rect mask="url(#rect-mask)" x="244.9379531047363" y="0" width="41.671251908814796" height="8" fill="#00ADD8"/>
         
-            <rect mask="url(#rect-mask)" x="286.6104233419065" y="0" width="37.70754633819055" height="8" fill="#f2a542"/>
+            <rect mask="url(#rect-mask)" x="286.6092050135511" y="0" width="37.710457434347425" height="8" fill="#f2a542"/>
         
-            <rect mask="url(#rect-mask)" x="324.317969680097" y="0" width="21.917188591240095" height="8" fill="#f1e05a"/>
+            <rect mask="url(#rect-mask)" x="324.3196624478985" y="0" width="21.916893396206625" height="8" fill="#f1e05a"/>
         
-            <rect mask="url(#rect-mask)" x="346.2351582713371" y="0" width="17.69533027700128" height="8" fill="#a56de2"/>
+            <rect mask="url(#rect-mask)" x="346.2365558441051" y="0" width="17.69509194471739" height="8" fill="#a56de2"/>
         
-            <rect mask="url(#rect-mask)" x="363.9304885483384" y="0" width="14.905377544843669" height="8" fill="#000080"/>
+            <rect mask="url(#rect-mask)" x="363.9316477888225" y="0" width="14.905176789468273" height="8" fill="#000080"/>
         
-            <rect mask="url(#rect-mask)" x="378.83586609318206" y="0" width="12.378766449786756" height="8" fill="#3178c6"/>
+            <rect mask="url(#rect-mask)" x="378.83682457829076" y="0" width="12.378599724462417" height="8" fill="#3178c6"/>
         
-            <rect mask="url(#rect-mask)" x="391.21463254296884" y="0" width="11.80145848494767" height="8" fill="#00ADD8"/>
+            <rect mask="url(#rect-mask)" x="391.21542430275315" y="0" width="11.801299535184658" height="8" fill="#00ADD8"/>
         
-            <rect mask="url(#rect-mask)" x="403.0160910279165" y="0" width="9.610532214994043" height="8" fill="#663399"/>
+            <rect mask="url(#rect-mask)" x="403.01672383793783" y="0" width="9.610402774059269" height="8" fill="#663399"/>
         
-            <rect mask="url(#rect-mask)" x="412.62662324291057" y="0" width="9.326598800427515" height="8" fill="#dea584"/>
+            <rect mask="url(#rect-mask)" x="412.6271266119971" y="0" width="9.326473183693707" height="8" fill="#dea584"/>
         
-            <rect mask="url(#rect-mask)" x="421.9532220433381" y="0" width="5.393375042403089" height="8" fill="#e34c26"/>
+            <rect mask="url(#rect-mask)" x="421.9535997956908" y="0" width="5.393302400899844" height="8" fill="#e34c26"/>
         
-            <rect mask="url(#rect-mask)" x="427.34659708574117" y="0" width="22.653402914258862" height="8" fill="#d4d4d4"/>
+            <rect mask="url(#rect-mask)" x="427.3469021965907" y="0" width="22.653097803409278" height="8" fill="#d4d4d4"/>
         
 
         <g transform="translate(5, 25)">
@@ -197,13 +197,13 @@
         <g transform="translate(156, 15)">
             <path d="M79,32 C84.8,32 89.5,28.5 89.5,22.3 C89.5,19.7 88.6,15.3 85.1,11.8 C85.5,14.4 82.9,15.3 82.9,15.3 C82.5,11.8 79,5.7 73.8,4.8 C74.4,8.3 74.6,11.8 70.3,15.3 C68.1,17 66.8,20 66.8,23.1 C66.8,28.5 71.5,32 79,32 M79,30.2 C76.1,30.2 73.8,28.5 73.8,25.4 C73.8,24.1 74.2,21.9 76,20.2 C75.8,21.9 77.3,22.8 77.3,22.8 C76.6,20.6 78.2,17.1 80.8,16.7 C80.5,18.4 80.4,20.2 82.6,21.9 C83.7,22.8 84.3,24.3 84.3,25.8 C84.3,28.5 81.9,30.2 79,30.2" fill="#2eb872"/>
             <text x="79" y="54" fill="#2eb872" font-family="Segoe UI, Ubuntu, sans-serif" font-weight="bold" font-size="22px" text-anchor="middle">
-                17
+                19
             </text>
             <text x="79" y="74" fill="#2eb872" font-family="Segoe UI, Ubuntu, sans-serif" font-weight="bold" font-size="12px" text-anchor="middle">
                 Current Streak
             </text>
             <text x="79" y="94" fill="#ffffff" opacity="0.6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10px" text-anchor="middle">
-                Nov 11, 2026 - Nov 27, 2026
+                Nov 11, 2026 - Nov 29, 2026
             </text>
         </g>
 
