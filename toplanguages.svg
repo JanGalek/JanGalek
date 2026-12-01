@@ -39,29 +39,29 @@
              <rect x="0" y="0" width="450" height="8" fill="white" rx="5"/>
         </mask>
         
-            <rect mask="url(#rect-mask)" x="0" y="0" width="244.9379531047363" height="8" fill="#4F5D95"/>
+            <rect mask="url(#rect-mask)" x="0" y="0" width="244.9034772102542" height="8" fill="#4F5D95"/>
         
-            <rect mask="url(#rect-mask)" x="244.9379531047363" y="0" width="41.671251908814796" height="8" fill="#00ADD8"/>
+            <rect mask="url(#rect-mask)" x="244.9034772102542" y="0" width="41.67126270219607" height="8" fill="#00ADD8"/>
         
-            <rect mask="url(#rect-mask)" x="286.6092050135511" y="0" width="37.710457434347425" height="8" fill="#f2a542"/>
+            <rect mask="url(#rect-mask)" x="286.5747399124503" y="0" width="37.71046720183284" height="8" fill="#f2a542"/>
         
-            <rect mask="url(#rect-mask)" x="324.3196624478985" y="0" width="21.916893396206625" height="8" fill="#f1e05a"/>
+            <rect mask="url(#rect-mask)" x="324.28520711428314" y="0" width="21.9168990729592" height="8" fill="#f1e05a"/>
         
-            <rect mask="url(#rect-mask)" x="346.2365558441051" y="0" width="17.69509194471739" height="8" fill="#a56de2"/>
+            <rect mask="url(#rect-mask)" x="346.20210618724235" y="0" width="17.695096527969998" height="8" fill="#a56de2"/>
         
-            <rect mask="url(#rect-mask)" x="363.9316477888225" y="0" width="14.905176789468273" height="8" fill="#000080"/>
+            <rect mask="url(#rect-mask)" x="363.89720271521236" y="0" width="14.90518065009757" height="8" fill="#000080"/>
         
-            <rect mask="url(#rect-mask)" x="378.83682457829076" y="0" width="12.378599724462417" height="8" fill="#3178c6"/>
+            <rect mask="url(#rect-mask)" x="378.80238336530994" y="0" width="12.378602930676301" height="8" fill="#3178c6"/>
         
-            <rect mask="url(#rect-mask)" x="391.21542430275315" y="0" width="11.801299535184658" height="8" fill="#00ADD8"/>
+            <rect mask="url(#rect-mask)" x="391.18098629598626" y="0" width="11.80130259187049" height="8" fill="#00ADD8"/>
         
-            <rect mask="url(#rect-mask)" x="403.01672383793783" y="0" width="9.610402774059269" height="8" fill="#663399"/>
+            <rect mask="url(#rect-mask)" x="402.9822888878567" y="0" width="9.610405263275132" height="8" fill="#663399"/>
         
-            <rect mask="url(#rect-mask)" x="412.6271266119971" y="0" width="9.326473183693707" height="8" fill="#dea584"/>
+            <rect mask="url(#rect-mask)" x="412.59269415113187" y="0" width="9.326475599368214" height="8" fill="#dea584"/>
         
-            <rect mask="url(#rect-mask)" x="421.9535997956908" y="0" width="5.393302400899844" height="8" fill="#e34c26"/>
+            <rect mask="url(#rect-mask)" x="421.9191697505001" y="0" width="5.393303797833377" height="8" fill="#e34c26"/>
         
-            <rect mask="url(#rect-mask)" x="427.3469021965907" y="0" width="22.653097803409278" height="8" fill="#d4d4d4"/>
+            <rect mask="url(#rect-mask)" x="427.31247354833346" y="0" width="22.687526451666596" height="8" fill="#d4d4d4"/>
         
 
         <g transform="translate(5, 25)">
@@ -71,7 +71,7 @@
                     
                         <g transform="translate(0, 0)" class="stagger" style="animation-delay: 450ms">
                             <circle cx="5" cy="6" r="5" fill="#4F5D95" />
-                            <text x="15" y="10" class='lang-name'>PHP 54.43%</text>
+                            <text x="15" y="10" class='lang-name'>PHP 54.42%</text>
                         </g>
                     
                         <g transform="translate(0, 25)" class="stagger" style="animation-delay: 550ms">
@@ -132,7 +132,7 @@
                     
                         <g transform="translate(0, 125)" class="stagger" style="animation-delay: 950ms">
                             <circle cx="5" cy="6" r="5" fill="#d4d4d4" />
-                            <text x="15" y="10" class='lang-name'>Others 5.03%</text>
+                            <text x="15" y="10" class='lang-name'>Others 5.04%</text>
                         </g>
                     
                 </g>
@@ -197,13 +197,13 @@
         <g transform="translate(156, 15)">
             <path d="M79,32 C84.8,32 89.5,28.5 89.5,22.3 C89.5,19.7 88.6,15.3 85.1,11.8 C85.5,14.4 82.9,15.3 82.9,15.3 C82.5,11.8 79,5.7 73.8,4.8 C74.4,8.3 74.6,11.8 70.3,15.3 C68.1,17 66.8,20 66.8,23.1 C66.8,28.5 71.5,32 79,32 M79,30.2 C76.1,30.2 73.8,28.5 73.8,25.4 C73.8,24.1 74.2,21.9 76,20.2 C75.8,21.9 77.3,22.8 77.3,22.8 C76.6,20.6 78.2,17.1 80.8,16.7 C80.5,18.4 80.4,20.2 82.6,21.9 C83.7,22.8 84.3,24.3 84.3,25.8 C84.3,28.5 81.9,30.2 79,30.2" fill="#2eb872"/>
             <text x="79" y="54" fill="#2eb872" font-family="Segoe UI, Ubuntu, sans-serif" font-weight="bold" font-size="22px" text-anchor="middle">
-                19
+                21
             </text>
             <text x="79" y="74" fill="#2eb872" font-family="Segoe UI, Ubuntu, sans-serif" font-weight="bold" font-size="12px" text-anchor="middle">
                 Current Streak
             </text>
             <text x="79" y="94" fill="#ffffff" opacity="0.6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10px" text-anchor="middle">
-                Nov 11, 2026 - Nov 29, 2026
+                Nov 11, 2026 - Dec  1, 2026
             </text>
         </g>
 
